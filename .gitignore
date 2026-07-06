@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+
+# Backend
+backend/.env
+
+# Build output
+frontend/dist/
+frontend/.env
+
+# Docker local data
+data/ 
+
+# docker-compose.yml. it contains sensitive data
+docker-compose.yml 
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript cache
+*.tsbuildinfo
+
+#Deployment files 
+deployment/*
+
+
+## my personal folders/files, nothinf to do with codes (mostly)
+# omit folder
+omit/*
+to debug locally/
+sql export files/railway DB (no data).sql
+sql export files/railway DB (insert).sql
+# sql files
+sql-files/*
+TO-DO.txt
+
+
+# macOS
+.DS_Store
+**/.DS_Store

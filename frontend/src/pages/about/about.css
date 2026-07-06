@@ -1,0 +1,159 @@
+.about-page__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 100px 0 0 0;
+}
+
+.about-page__body h1 {
+  font-family: var(--serif);
+}
+.about-page__body p {
+    /* background-color: aqua; */
+    text-align: left;
+    margin: 2rem 0;
+    max-width: 1000px;
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: normal;
+}
+
+ul {
+  position: relative;
+  background-color: white;
+  padding: 2.5rem;
+  font-size: 1.1rem;
+  border-radius: 0.8rem;
+  line-height: 2rem;
+}
+
+ul .about-live-pulse {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  margin: 0;
+}
+
+
+
+
+/* Live Pulse */
+.about-live-pulse {
+  position: relative;
+  display: inline-block;
+  margin: 2rem;
+  background-color: var(--pink-light);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  animation: About-livePulse 3s ease infinite;
+
+  span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--purple);
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    animation: About-livePulse 3s ease infinite;
+    animation-delay: 1.5s;
+  }
+}
+
+@keyframes About-livePulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--purple);
+  }
+  100% {
+    box-shadow: 0 0 0 1rem rgb(from var(--pink-light) r g b / 0.3);
+  }
+}
+
+
+
+
+
+
+/* About Button */
+.homepage-return__button {
+  background: var(--pink-mid) !important;
+  color: var(--bg) !important;
+  margin-top: 3rem;
+  padding: 1rem 2rem !important;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 0.3rem;
+  width: auto !important;
+  transition: background 0.2s;
+}
+
+.homepage-return__button:hover { 
+    background: var(--pink-light) !important; 
+    border: 0.1rem solid var(--pink-mid);
+    color: var(--pink-mid) !important;
+}
+
+
+
+
+
+
+
+
+
+/* MOBILE RESPONSIVENESS */
+/* Tablet */
+@media screen and (max-width: 768px) {
+  .about-page__body {
+    margin: 5rem 0 0 0;
+    padding: 0 2rem;
+  }
+
+  .about-page__body p {
+    font-size: 1.05rem;
+    margin: 1.5rem 0;
+  }
+
+  ul {
+    padding: 1.5rem;
+    font-size: 1rem;
+    line-height: 1.7rem;
+  }
+}
+
+
+
+
+/* Phone */
+@media (max-width: 480px) {
+  .about-page__body {
+    margin: 5rem 0 0 0;
+    padding: 0 2rem;
+  }
+
+  .about-page__body h1 {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .about-page__body p {
+    font-size: 0.95rem;
+    text-align: left;
+  }
+
+  ul {
+    padding: 1.1rem 2rem;
+    font-size: 0.9rem;
+    line-height: 1.5rem;
+  }
+
+  .homepage-return__button {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.7rem;
+  }
+}

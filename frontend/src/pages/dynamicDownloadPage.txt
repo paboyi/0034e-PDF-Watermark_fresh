@@ -1,0 +1,54 @@
+DELETE the whole file if vercel deployment works fine
+
+import { useSelector } from 'react-redux';
+import { RootState } from '../lib/Store'; 
+
+
+
+function dynamicDownloadPage () {
+  //naming convention must be capital camelcase for navigation to work
+  const downloadCart = useSelector((state: RootState) => state.downloadCart.products);
+
+  return (
+    <>
+      <div>
+        <h1>Download Page</h1>
+        Payment successful
+        <p>links to your products below</p>
+      </div>
+
+      <div className="linktopdf">
+      {downloadCart.map((result, index) => (
+        <div>
+          {
+            <img
+              src={result.color}
+              alt="pdf_icon"
+              className="pdf-image"
+              height="200cm"
+              loading="lazy"
+            ></img>
+          }
+
+          {<p>Name: {result.name} </p>}
+          {
+            <button>
+              <a
+                key={index}
+                href={result.link}
+                target="_blank"
+              >
+                {' '}
+                Download{' '}
+              </a>
+            </button>
+          }
+          <br></br>
+        </div>
+      ))}
+    </div>
+    </>
+  );
+}
+
+export default dynamicDownloadPage;

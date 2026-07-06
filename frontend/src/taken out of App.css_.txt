@@ -1,0 +1,293 @@
+
+
+
+/*  PDF product card  */
+.pdf-image {
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  display: block;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.pdf-image:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+
+
+
+
+
+
+
+
+/*  Options / Layout picker  */
+.options {
+  display: flex;
+  gap: 12px;
+  padding: 20px 0;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.pick-layout {
+  background: white !important;
+  border: 1.5px solid var(--border) !important;
+  padding: 10px 20px !important;
+  font-size: 14px;
+  color: var(--pink-mid);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: auto !important;
+  transition: border-color 0.2s;
+}
+
+.pick-layout:hover { border-color: var(--pink-mid) !important; }
+
+.hidden-option {
+  background: white;
+  border: 1.5px solid var(--border);
+  border-radius: 4px;
+  position: absolute;
+  z-index: 10;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  padding: 0 !important;
+  min-width: 140px;
+}
+
+.hidden-option div {
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.hidden-option div:hover { background: var(--bg); }
+
+/*  Add to cart / pay button  */
+.div-export {
+  width: 50%;
+  margin: 40px auto;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.export-pay {
+  background: var(--pink-mid) !important;
+  /* color: var(--bg) !important; */
+  color: red;
+  padding: 14px 48px !important;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  transition: background 0.2s, transform 0.15s;
+  width: auto !important;
+  position: static !important;
+}
+
+.export-pay:hover {
+  background: var(--pink-light) !important;
+  transform: translateY(-1px);
+}
+
+/*  Other PDFs section  */
+.other-pdfs {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 60px 40px;
+  border-top: 1px solid var(--border);
+  margin-top: 40px;
+}
+
+.other-pdfs h5 {
+  font-family: var(--serif);
+  font-size: 13px;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--muted);
+  margin-top: 10px;
+  text-align: center;
+}
+
+.other-pdfs button {
+  background: transparent !important;
+  border: 1px solid var(--border) !important;
+  color: var(--pink-mid) !important;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 7px 14px !important;
+  border-radius: 3px;
+  margin-top: 8px;
+  width: auto !important;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.other-pdfs button:hover {
+  border-color: var(--pink-mid) !important;
+  background: var(--pink-mid) !important;
+  color: var(--bg) !important;
+}
+
+/*  Cart table  */
+#cartItems {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+#cartItems th {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 500;
+  padding: 12px 16px;
+  border-bottom: 1.5px solid var(--border);
+  text-align: left;
+}
+
+#cartItems td {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--pink-mid);
+}
+
+.cartQuantity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cartQuantity button {
+  width: 28px !important;
+  height: 28px;
+  border: 1.5px solid var(--border) !important;
+  border-radius: 50%;
+  font-size: 16px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.cartQuantity button:hover {
+  background: var(--pink-mid) !important;
+  color: white !important;
+  border-color: var(--pink-mid) !important;
+}
+
+.removeButton {
+  font-size: 12px !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pink-mid) !important;
+  border: 1px solid var(--pink-mid) !important;
+  padding: 5px 10px !important;
+  border-radius: 3px;
+  width: auto !important;
+  transition: border-color 0.2s;
+}
+
+.removeButton:hover {
+  border-color: var(--pink-mid) !important;
+  background: var(--pink-mid) !important;
+  color: white !important;
+}
+
+.cart-summary {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 32px;
+  padding: 24px 0;
+  border-top: 2px solid var(--pink-mid);
+}
+
+.cart-summary h2 {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+#totalPrice { 
+  /* background: var(--pink-light); */
+  /* display: flex; */
+  color: var(--pink-mid); 
+  /* width: 500px; */
+  justify-content: space-between;
+  gap: 10px;
+}
+
+#checkout {
+  background: var(--pink-light) !important;
+  color: var(--pink-mid) !important;
+  padding: 12px 40px !important;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  width: auto !important;
+  transition: background 0.2s, transform 0.15s;
+}
+
+#checkout:hover {
+  background: var(--hover-highlight) !important;
+  transform: translateY(-1px);
+  color: var(--text-black) !important;
+}
+
+/*  Download page  */
+.linktopdf {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+  padding: 40px;
+}
+
+.linktopdf > div {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  max-width: 240px;
+}
+
+.linktopdf p {
+  font-family: var(--serif);
+  font-size: 16px;
+  margin: 12px 0;
+}
+
+.linktopdf button {
+  background: var(--pink-mid) !important;
+  width: auto !important;
+  padding: 0 !important;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.linktopdf button a {
+  display: block;
+  padding: 10px 24px;
+  color: var(--bg) !important;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.linktopdf button:hover { background: var(--pink-light) !important; }
